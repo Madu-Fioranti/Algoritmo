@@ -1,0 +1,61 @@
+Algoritmo "Calculadora trigonometrica basica"
+
+Var
+   ang, rseno, rcosseno, rtg: real
+   r: caractere
+   resp: caractere 
+
+Inicio
+   escreval("Olá! Este programa é capaz de calcular seno, cosseno e tangente, usando radianos ou graus.")
+   escreva("Para começar, informe exatamente qual operação você deseja calcular (seno, cosseno, tangente): ")
+   leia(r)
+
+   SE (r = "seno") ENTAO
+      escreva("Que ângulo você deseja calcular? ")
+      leia(ang)
+      escreva(ang, " está em radianos? (responda com 'sim' ou 'nao'): ")
+      leia(resp)
+      
+      SE (resp = "sim") ENTAO
+         rseno <- sen(ang)
+         escreval("O seu resultado é: ", rseno)
+      SENAO
+         ang <- GrauPRad(ang)
+         rseno <- sen(ang)
+         escreval("O seu resultado é: ", rseno)
+      FIMSE
+   FIMSE
+
+   SE (r = "cosseno") ENTAO
+      escreva("Que ângulo você deseja calcular? ")
+      leia(ang)
+      escreva(ang, " está em radianos? (responda com 'sim' ou 'nao'): ")
+      leia(resp)
+      
+      SE (resp = "sim") ENTAO
+         rcosseno <- cos(ang)
+         escreval("O seu resultado é: ", rcosseno)
+      SENAO
+         ang <- GrauPRad(ang)
+         rcosseno <- cos(ang)
+         escreval("O seu resultado é: ", rcosseno)
+      FIMSE
+   FIMSE
+
+   SE (r = "tangente") ENTAO
+      escreva("Que ângulo você deseja calcular? ")
+      leia(ang)
+      escreva(ang, " está em radianos? (responda com 'sim' ou 'nao'): ")
+      leia(resp)
+      
+      SE (resp = "sim") ENTAO
+         rtg <- tan(ang)
+         escreval("O seu resultado é: ", rtg)
+      SENAO
+         ang <- GrauPRad(ang)
+         rtg <- tan(ang)
+         escreval("O seu resultado é: ", rtg)
+      FIMSE
+   FIMSE
+
+Fimalgoritmo
