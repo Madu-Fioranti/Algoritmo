@@ -1,0 +1,18 @@
+Algoritmo "Soma de dois numeros"
+Var
+
+  N1, N2, soma: inteiro
+
+Inicio
+  escreva ("Este programa é capaz de somar dois numeros inteiros quais quer.")
+  escreva("Digite um numero: ")
+  leia (N1)
+  escreva("Digite outro numero: ")
+  leia (N2)
+
+          soma <- N1 + N2
+
+escreva ("O resultado da soma entre", N1, " e ", N2 ," corresponde a ", soma, ".")
+
+
+Fimalgoritmo
